@@ -121,16 +121,6 @@ Led the data analyst team in a 9-member BCC project. Built the automatic data re
   <img alt="Training log: from first lines of code (Aug 2024) to Researcher at the Intelligent Systems Laboratory (Nov 2026)" src="assets/training-log-light.svg" width="100%">
 </picture>
 
------  ---------  ------------------------------------------------------------
-01     AUG 2024   epoch zero: Informatics Engineering, Universitas Brawijaya
-02     MAR 2025   Data Science member, Basic Computing Community (BCC)
-03     MAR 2025   R&D staff, K-RISMA student research group
-04     AUG 2025   lab teaching assistant: Basic Programming, then Database Systems
-05     OCT 2025   ML core team, GDGoC UB: 5 hands-on Study Jams
-06     MAR 2026   Vice Head of Data Science, BCC FILKOM UB
-07     NOV 2026   Researcher, Intelligent Systems Laboratory (passed probation)  ★ best
-```
-
 ---
 
 ### 🏆 Leaderboard
