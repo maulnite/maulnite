@@ -115,8 +115,12 @@ Led the data analyst team in a 9-member BCC project. Built the automatic data re
 
 ### 📈 Training Log
 
-```txt
-ckpt   date       checkpoint
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/training-log-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/training-log-light.svg">
+  <img alt="Training log: from first lines of code (Aug 2024) to Researcher at the Intelligent Systems Laboratory (Nov 2026)" src="assets/training-log-light.svg" width="100%">
+</picture>
+
 -----  ---------  ------------------------------------------------------------
 01     AUG 2024   epoch zero: Informatics Engineering, Universitas Brawijaya
 02     MAR 2025   Data Science member, Basic Computing Community (BCC)
@@ -153,6 +157,20 @@ ckpt   date       checkpoint
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=maulnite&theme=github-dark-blue&hide_border=true&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B" height="190" alt="GitHub streak" />
 </p>
+
+### 👾 Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maulnite/maulnite/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maulnite/maulnite/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/maulnite/maulnite/output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maulnite/maulnite/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maulnite/maulnite/output/github-snake.svg">
+  <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/maulnite/maulnite/output/github-snake.svg" width="100%">
+</picture>
 
 ---
 
