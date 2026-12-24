@@ -79,9 +79,9 @@ Ranks 4,691 Kalimantan grid cells by next-day hotspot risk for a fire dashboard.
 <td width="50%" valign="top">
 
 #### ☀️ [Solar Forecast Correction: End-to-End MLOps](https://github.com/maulnite/malang-solar-mlops)
-Corrects weather-forecast solar irradiance for Malang, cutting error by **20.3%** (75.6 → 60.2 W/m²). Versioned with DVC, tracked in MLflow, retrained by GitHub Actions, served on 3 Docker replicas with Prometheus + Grafana.
+Corrects the solar radiation forecast for Malang up to **24 hours ahead**, cutting error by **15.0%** (66.6 → 56.6 W/m²) on six months of validation data. Versioned with DVC, tracked in MLflow, retrained by GitHub Actions, served on 3 Docker replicas with Prometheus + Grafana. The live demo corrects the latest forecast and is scored automatically.
 
-`MLflow` `DVC` `FastAPI` `Grafana`
+`MLflow` `DVC` `FastAPI` `Grafana` · [**Live demo**](https://huggingface.co/spaces/maulnite/malang-solar-forecast)
 
 </td>
 <td width="50%" valign="top">
