@@ -22,7 +22,7 @@
 ```yaml
 name:        Orie Abyan Maulana
 role:        AI Engineer · Researcher @ Intelligent Systems Laboratory, FILKOM UB
-education:   Informatics Engineering, Universitas Brawijaya (2024–2028) · GPA 3.96/4.00
+education:   Informatics Engineering, Universitas Brawijaya (2024–2028) · GPA 3.94/4.00
 location:    Malang, Indonesia
 focus:       [computer vision, medical imaging, document AI, MLOps]
 
